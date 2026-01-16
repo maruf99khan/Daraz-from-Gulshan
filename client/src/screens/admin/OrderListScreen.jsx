@@ -183,7 +183,7 @@ const OrderListScreen = () => {
                         <td className="px-8 py-6 text-sm text-secondary font-mono">#{order._id.slice(-6)}</td>
                         <td className="px-8 py-6 text-sm font-bold text-primary">{order.user?.name || 'Unknown'}</td>
                         <td className="px-8 py-6 text-sm text-secondary">{new Date(order.createdAt).toLocaleDateString()}</td>
-                        <td className="px-8 py-6 text-sm font-bold text-primary">${order.totalPrice?.toFixed(2)}</td>
+                        <td className="px-8 py-6 text-sm font-bold text-primary">৳{order.totalPrice?.toFixed(2)}</td>
                         <td className="px-8 py-6">
                           <select
                             value={order.status || 'Processing'}

@@ -17,6 +17,10 @@ const Product = ({ product }) => {
           <img
             src={product.image}
             alt={product.name}
+            onError={(e) => {
+              e.target.onerror = null; 
+              e.target.src = 'https://images.unsplash.com/photo-1557683316-973673baf926?w=800&q=80'; // Premium abstract placeholder
+            }}
             className="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-700 ease-out"
           />
           
@@ -51,9 +55,10 @@ const Product = ({ product }) => {
           </p>
 
           {/* Price and Action */}
+          {/* Price and Action */}
           <div className="flex items-center justify-between mt-auto">
             <span className="text-xl font-bold text-white tracking-tight">
-              ${product.price}
+              ৳{product.price}
             </span>
             <motion.button 
               whileHover={{ scale: 1.1 }}

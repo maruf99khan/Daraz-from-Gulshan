@@ -189,7 +189,7 @@ const ProductCard = ({ product, index }) => {
                   <h2 className="text-3xl font-serif font-bold text-primary mb-4">{product.name}</h2>
                   <p className="text-secondary mb-6">{product.description || product.desc}</p>
                   <div className="flex items-center gap-4 mb-8">
-                    <span className="text-4xl font-bold text-primary">${product.price?.toFixed(2) || product.price}</span>
+                    <span className="text-4xl font-bold text-primary">৳{product.price?.toFixed(2) || product.price}</span>
                     <div className="flex items-center gap-1 text-[#B08D55]">
                       {[...Array(5)].map((_, i) => (
                         <Star key={i} size={16} fill={i < Math.round(product.rating || 0) ? "currentColor" : "none"} />
